@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:08:14.064832+05:30",
+  "updated_at": "2026-11-30T05:36:23.111023+05:30",
   "total_instruments": 26849,
   "data": {
     "IN0020200104": {
@@ -25703,44 +25703,44 @@
     "INF209K01RU9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 458.4658,
-      "date": "27-Nov-2026"
+      "price": 458.6389,
+      "date": "29-Nov-2026"
     },
     "INF209K01VA3": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 464.8845,
-      "date": "27-Nov-2026"
+      "price": 465.0637,
+      "date": "29-Nov-2026"
     },
     "INF209K01KQ2": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF209K01SQ5": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF209K01UZ2": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF209K01VD7": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 139.811,
-      "date": "27-Nov-2026"
+      "price": 139.8649,
+      "date": "29-Nov-2026"
     },
     "INF209K01VC9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.225,
-      "date": "27-Nov-2026"
+      "price": 100.2636,
+      "date": "29-Nov-2026"
     },
     "INF209K01KN9": {
       "type": "MUTUAL_FUND",
@@ -25763,8 +25763,8 @@
     "INF209KA1LI1": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 106.2876,
-      "date": "27-Nov-2026"
+      "price": 106.3277,
+      "date": "29-Nov-2026"
     },
     "INF209K01KP4": {
       "type": "MUTUAL_FUND",
@@ -25775,14 +25775,14 @@
     "INF209K01KU4": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.225,
-      "date": "27-Nov-2026"
+      "price": 100.2629,
+      "date": "29-Nov-2026"
     },
     "INF209KA1LJ9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.225,
-      "date": "27-Nov-2026"
+      "price": 100.2629,
+      "date": "29-Nov-2026"
     },
     "INF0QA701029": {
       "type": "MUTUAL_FUND",
@@ -27659,86 +27659,86 @@
     "INF200K01UR8": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1468.2781,
-      "date": "27-Nov-2026"
+      "price": 1468.8274,
+      "date": "29-Nov-2026"
     },
     "INF200K01US6": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1468.2781,
-      "date": "27-Nov-2026"
+      "price": 1468.8274,
+      "date": "29-Nov-2026"
     },
     "INF200K01UQ0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
       "price": 1144.0484,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF200K01UU2": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1385.4972,
-      "date": "27-Nov-2026"
+      "price": 1386.0156,
+      "date": "29-Nov-2026"
     },
     "INF200K01UV0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1385.4972,
-      "date": "27-Nov-2026"
+      "price": 1386.0156,
+      "date": "29-Nov-2026"
     },
     "INF200K01UT4": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4496.3302,
-      "date": "27-Nov-2026"
+      "price": 4498.0123,
+      "date": "29-Nov-2026"
     },
     "INF200K01LU1": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4486.4405,
-      "date": "27-Nov-2026"
+      "price": 4488.0958,
+      "date": "29-Nov-2026"
     },
     "INF200K01LR7": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1441.3327,
-      "date": "27-Nov-2026"
+      "price": 1441.8645,
+      "date": "29-Nov-2026"
     },
     "INF200K01LX5": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
       "price": 1140.7391,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF200K01LY3": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1458.5743,
-      "date": "27-Nov-2026"
+      "price": 1459.1124,
+      "date": "29-Nov-2026"
     },
     "INF200K01LZ0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1458.5743,
-      "date": "27-Nov-2026"
+      "price": 1459.1124,
+      "date": "29-Nov-2026"
     },
     "INF200K01MB9": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1378.6058,
-      "date": "27-Nov-2026"
+      "price": 1379.1146,
+      "date": "29-Nov-2026"
     },
     "INF200K01MC7": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1378.6058,
-      "date": "27-Nov-2026"
+      "price": 1379.1146,
+      "date": "29-Nov-2026"
     },
     "INF200K01MA1": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4444.4149,
-      "date": "27-Nov-2026"
+      "price": 4446.0547,
+      "date": "29-Nov-2026"
     },
     "INF903JA1JK3": {
       "type": "MUTUAL_FUND",
@@ -28050,85 +28050,85 @@
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
       "price": 1001.4576,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF582M01682": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
       "price": 1004.0984,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF582M01724": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.4053,
-      "date": "27-Nov-2026"
+      "price": 1001.7942,
+      "date": "29-Nov-2026"
     },
     "INF582M01708": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.4053,
-      "date": "27-Nov-2026"
+      "price": 1001.7942,
+      "date": "29-Nov-2026"
     },
     "INF582M01674": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 2774.8179,
-      "date": "27-Nov-2026"
+      "price": 2775.8956,
+      "date": "29-Nov-2026"
     },
     "INF582M01732": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.3051,
-      "date": "27-Nov-2026"
+      "price": 1001.6939,
+      "date": "29-Nov-2026"
     },
     "INF582M01716": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.3051,
-      "date": "27-Nov-2026"
+      "price": 1001.6939,
+      "date": "29-Nov-2026"
     },
     "INF582M01690": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.7137,
-      "date": "27-Nov-2026"
+      "price": 1002.103,
+      "date": "29-Nov-2026"
     },
     "INF582M01062": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.3879,
-      "date": "27-Nov-2026"
+      "price": 1001.7727,
+      "date": "29-Nov-2026"
     },
     "INF582M01047": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.3879,
-      "date": "27-Nov-2026"
+      "price": 1001.7727,
+      "date": "29-Nov-2026"
     },
     "INF582M01013": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 2737.5869,
-      "date": "27-Nov-2026"
+      "price": 2738.6388,
+      "date": "29-Nov-2026"
     },
     "INF582M01070": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1000.873,
-      "date": "27-Nov-2026"
+      "price": 1001.2576,
+      "date": "29-Nov-2026"
     },
     "INF582M01054": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1000.873,
-      "date": "27-Nov-2026"
+      "price": 1001.2576,
+      "date": "29-Nov-2026"
     },
     "INF582M01039": {
       "type": "MUTUAL_FUND",
       "name": "Union Liquid Fund",
-      "price": 1001.9898,
-      "date": "27-Nov-2026"
+      "price": 1002.3748,
+      "date": "29-Nov-2026"
     },
     "INF109K01EW5": {
       "type": "MUTUAL_FUND",
@@ -30095,50 +30095,50 @@
     "INF209KB1ZL4": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.02,
-      "date": "27-Nov-2026"
+      "price": 1000.3366,
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZJ8": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.0203,
-      "date": "27-Nov-2026"
+      "price": 1000.3209,
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZE9": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.02,
-      "date": "27-Nov-2026"
+      "price": 1000.3289,
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZI0": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
       "price": 1000.02,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZD1": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
       "price": 1000.02,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZG4": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.02,
-      "date": "27-Nov-2026"
+      "price": 1000.3279,
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZH2": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1507.1996,
-      "date": "27-Nov-2026"
+      "price": 1507.6772,
+      "date": "29-Nov-2026"
     },
     "INF209KB1ZC3": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1493.3212,
-      "date": "27-Nov-2026"
+      "price": 1493.7827,
+      "date": "29-Nov-2026"
     },
     "INF0QA701AE3": {
       "type": "MUTUAL_FUND",
@@ -31271,50 +31271,50 @@
     "INF200K01TJ7": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1406.2855,
-      "date": "27-Nov-2026"
+      "price": 1406.7227,
+      "date": "29-Nov-2026"
     },
     "INF200K01TK5": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 4530.7398,
-      "date": "27-Nov-2026"
+      "price": 4532.1481,
+      "date": "29-Nov-2026"
     },
     "INF200K01TL3": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1436.0191,
-      "date": "27-Nov-2026"
+      "price": 1436.4655,
+      "date": "29-Nov-2026"
     },
     "INF200K01TM1": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1436.0191,
-      "date": "27-Nov-2026"
+      "price": 1436.4655,
+      "date": "29-Nov-2026"
     },
     "INF200K01LN6": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1399.5567,
-      "date": "27-Nov-2026"
+      "price": 1399.9872,
+      "date": "29-Nov-2026"
     },
     "INF200K01LQ9": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 4468.5999,
-      "date": "27-Nov-2026"
+      "price": 4469.9745,
+      "date": "29-Nov-2026"
     },
     "INF200K01LO4": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1429.0421,
-      "date": "27-Nov-2026"
+      "price": 1429.4816,
+      "date": "29-Nov-2026"
     },
     "INF200K01LP1": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1429.0421,
-      "date": "27-Nov-2026"
+      "price": 1429.4816,
+      "date": "29-Nov-2026"
     },
     "INF903JA1HJ9": {
       "type": "MUTUAL_FUND",
@@ -31440,49 +31440,49 @@
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
       "price": 1000.8116,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF582M01FA2": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1466.9235,
-      "date": "27-Nov-2026"
+      "price": 1467.3766,
+      "date": "29-Nov-2026"
     },
     "INF582M01FG9": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1000.9252,
-      "date": "27-Nov-2026"
+      "price": 1001.2341,
+      "date": "29-Nov-2026"
     },
     "INF582M01FE4": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1000.9252,
-      "date": "27-Nov-2026"
+      "price": 1001.2341,
+      "date": "29-Nov-2026"
     },
     "INF582M01FK1": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
       "price": 1001.2621,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF582M01FJ3": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1455.8622,
-      "date": "27-Nov-2026"
+      "price": 1456.3051,
+      "date": "29-Nov-2026"
     },
     "INF582M01FP0": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1000.9201,
-      "date": "27-Nov-2026"
+      "price": 1001.2263,
+      "date": "29-Nov-2026"
     },
     "INF582M01FN5": {
       "type": "MUTUAL_FUND",
       "name": "Union Overnight Fund",
-      "price": 1000.9201,
-      "date": "27-Nov-2026"
+      "price": 1001.2263,
+      "date": "29-Nov-2026"
     },
     "INF582M01FL9": {
       "type": "MUTUAL_FUND",
@@ -47411,19 +47411,19 @@
     "INF2VOA01103": {
       "type": "MUTUAL_FUND",
       "name": "AlphaGrep Flexi Cap Fund",
-      "price": 10.071,
+      "price": 10.0711,
       "date": "27-Nov-2026"
     },
     "INF2VOA01129": {
       "type": "MUTUAL_FUND",
       "name": "AlphaGrep Flexi Cap Fund",
-      "price": 10.071,
+      "price": 10.0711,
       "date": "27-Nov-2026"
     },
     "INF2VOA01111": {
       "type": "MUTUAL_FUND",
       "name": "AlphaGrep Flexi Cap Fund",
-      "price": 10.071,
+      "price": 10.0711,
       "date": "27-Nov-2026"
     },
     "INF846K01B28": {
@@ -48575,31 +48575,31 @@
     "INF769K01BJ9": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large & Midcap Fund",
-      "price": 86.057,
+      "price": 86.058,
       "date": "27-Nov-2026"
     },
     "INF769K01BK7": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large & Midcap Fund",
-      "price": 86.057,
+      "price": 86.058,
       "date": "27-Nov-2026"
     },
     "INF769K01101": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large & Midcap Fund",
-      "price": 161.047,
+      "price": 161.048,
       "date": "27-Nov-2026"
     },
     "INF769K01127": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large & Midcap Fund",
-      "price": 49.534,
+      "price": 49.535,
       "date": "27-Nov-2026"
     },
     "INF769K01119": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large & Midcap Fund",
-      "price": 49.534,
+      "price": 49.535,
       "date": "27-Nov-2026"
     },
     "INF0GCD01891": {
@@ -49061,25 +49061,25 @@
     "INF769K01AX2": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large Cap Fund",
-      "price": 135.005,
+      "price": 135.007,
       "date": "27-Nov-2026"
     },
     "INF769K01AY0": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large Cap Fund",
-      "price": 70.472,
+      "price": 70.473,
       "date": "27-Nov-2026"
     },
     "INF769K01AZ7": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large Cap Fund",
-      "price": 70.472,
+      "price": 70.473,
       "date": "27-Nov-2026"
     },
     "INF769K01010": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Large Cap Fund",
-      "price": 118.218,
+      "price": 118.219,
       "date": "27-Nov-2026"
     },
     "INF769K01036": {
@@ -49499,31 +49499,31 @@
     "INF769K01EZ9": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Midcap Fund",
-      "price": 28.551,
+      "price": 28.552,
       "date": "27-Nov-2026"
     },
     "INF769K01FC5": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Midcap Fund",
-      "price": 28.551,
+      "price": 28.552,
       "date": "27-Nov-2026"
     },
     "INF769K01EY2": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Midcap Fund",
-      "price": 39.583,
+      "price": 39.584,
       "date": "27-Nov-2026"
     },
     "INF769K01EX4": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Midcap Fund",
-      "price": 25.85,
+      "price": 25.851,
       "date": "27-Nov-2026"
     },
     "INF769K01FB7": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Midcap Fund",
-      "price": 25.85,
+      "price": 25.851,
       "date": "27-Nov-2026"
     },
     "INF2F0001669": {
@@ -53351,38 +53351,38 @@
     "INF2VOA01137": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1018.1145,
-      "date": "26-Nov-2026"
+      "price": 1018.2444,
+      "date": "27-Nov-2026"
     },
     "INF2VOA01152": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1018.1145,
-      "date": "26-Nov-2026"
+      "price": 1018.2444,
+      "date": "27-Nov-2026"
     },
     "INF2VOA01145": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1018.1145,
-      "date": "26-Nov-2026"
+      "price": 1018.2444,
+      "date": "27-Nov-2026"
     },
     "INF2VOA01160": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1017.5916,
-      "date": "26-Nov-2026"
+      "price": 1017.7164,
+      "date": "27-Nov-2026"
     },
     "INF2VOA01186": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1017.5916,
-      "date": "26-Nov-2026"
+      "price": 1017.7164,
+      "date": "27-Nov-2026"
     },
     "INF2VOA01178": {
       "type": "MUTUAL_FUND",
       "name": "ALPHAGREP LIQUID OMNI FOF",
-      "price": 1017.5916,
-      "date": "26-Nov-2026"
+      "price": 1017.7164,
+      "date": "27-Nov-2026"
     },
     "INF846KA1408": {
       "type": "MUTUAL_FUND",
@@ -54731,37 +54731,37 @@
     "INF769K01OY1": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.175,
+      "price": 10.728,
       "date": "27-Nov-2026"
     },
     "INF769K01PA8": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.175,
+      "price": 10.728,
       "date": "27-Nov-2026"
     },
     "INF769K01OZ8": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.175,
+      "price": 10.728,
       "date": "27-Nov-2026"
     },
     "INF769K01OV7": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.146,
+      "price": 10.697,
       "date": "27-Nov-2026"
     },
     "INF769K01OX3": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.146,
+      "price": 10.697,
       "date": "27-Nov-2026"
     },
     "INF769K01OW5": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Income plus Arbitrage Active FOF",
-      "price": 10.146,
+      "price": 10.697,
       "date": "27-Nov-2026"
     },
     "INF769K01PH3": {
@@ -62627,37 +62627,37 @@
     "INF769K01FS1": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.789,
+      "price": 14.797,
       "date": "27-Nov-2026"
     },
     "INF769K01FR3": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.769,
+      "price": 14.777,
       "date": "27-Nov-2026"
     },
     "INF769K01FT9": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.769,
+      "price": 14.777,
       "date": "27-Nov-2026"
     },
     "INF769K01FP7": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.098,
+      "price": 14.106,
       "date": "27-Nov-2026"
     },
     "INF769K01FO0": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.098,
+      "price": 14.105,
       "date": "27-Nov-2026"
     },
     "INF769K01FQ5": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Arbitrage Fund",
-      "price": 14.098,
+      "price": 14.105,
       "date": "27-Nov-2026"
     },
     "INF0J8L01065": {
@@ -73110,73 +73110,73 @@
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
       "price": 1075.8332,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF769K01CM1": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 3036.3283,
-      "date": "27-Nov-2026"
+      "price": 3037.4938,
+      "date": "29-Nov-2026"
     },
     "INF769K01CN9": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1134.9065,
-      "date": "27-Nov-2026"
+      "price": 1135.3421,
+      "date": "29-Nov-2026"
     },
     "INF769K01CQ2": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1134.9065,
-      "date": "27-Nov-2026"
+      "price": 1135.3421,
+      "date": "29-Nov-2026"
     },
     "INF769K01PD2": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1216.478,
-      "date": "27-Nov-2026"
+      "price": 1216.945,
+      "date": "29-Nov-2026"
     },
     "INF769K01CP4": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1216.478,
-      "date": "27-Nov-2026"
+      "price": 1216.945,
+      "date": "29-Nov-2026"
     },
     "INF769K01804": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
       "price": 1066.4347,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF769K01788": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 2980.3732,
-      "date": "27-Nov-2026"
+      "price": 2981.5005,
+      "date": "29-Nov-2026"
     },
     "INF769K01838": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1152.5588,
-      "date": "27-Nov-2026"
+      "price": 1152.9948,
+      "date": "29-Nov-2026"
     },
     "INF769K01820": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1152.5588,
-      "date": "27-Nov-2026"
+      "price": 1152.9948,
+      "date": "29-Nov-2026"
     },
     "INF769K01PC4": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1152.7992,
-      "date": "27-Nov-2026"
+      "price": 1153.2352,
+      "date": "29-Nov-2026"
     },
     "INF769K01812": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Liquid Fund",
-      "price": 1152.7992,
-      "date": "27-Nov-2026"
+      "price": 1153.2352,
+      "date": "29-Nov-2026"
     },
     "INF680P01430": {
       "type": "MUTUAL_FUND",
@@ -77226,25 +77226,25 @@
       "type": "MUTUAL_FUND",
       "name": "Helios Overnight Fund",
       "price": 1000.0,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF0R8701079": {
       "type": "MUTUAL_FUND",
       "name": "Helios Overnight Fund",
-      "price": 1194.3167,
-      "date": "27-Nov-2026"
+      "price": 1194.6796,
+      "date": "29-Nov-2026"
     },
     "INF0R8701103": {
       "type": "MUTUAL_FUND",
       "name": "Helios Overnight Fund",
       "price": 1000.0,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF0R8701095": {
       "type": "MUTUAL_FUND",
       "name": "Helios Overnight Fund",
-      "price": 1192.4941,
-      "date": "27-Nov-2026"
+      "price": 1192.8535,
+      "date": "29-Nov-2026"
     },
     "INF336L01OG4": {
       "type": "MUTUAL_FUND",
@@ -77465,62 +77465,62 @@
     "INF769K01FJ0": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.0248,
-      "date": "27-Nov-2026"
+      "price": 1000.0247,
+      "date": "29-Nov-2026"
     },
     "INF769K01FG6": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1429.1643,
-      "date": "27-Nov-2026"
+      "price": 1429.6052,
+      "date": "29-Nov-2026"
     },
     "INF769K01FF8": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3206,
-      "date": "27-Nov-2026"
+      "price": 1000.6292,
+      "date": "29-Nov-2026"
     },
     "INF769K01FI2": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3206,
-      "date": "27-Nov-2026"
+      "price": 1000.6292,
+      "date": "29-Nov-2026"
     },
     "INF769K01FK8": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3055,
-      "date": "27-Nov-2026"
+      "price": 1000.614,
+      "date": "29-Nov-2026"
     },
     "INF769K01FL6": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
       "price": 1000.007,
-      "date": "27-Nov-2026"
+      "date": "29-Nov-2026"
     },
     "INF769K01FE1": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1419.9917,
-      "date": "27-Nov-2026"
+      "price": 1420.4232,
+      "date": "29-Nov-2026"
     },
     "INF769K01FD3": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3172,
-      "date": "27-Nov-2026"
+      "price": 1000.6212,
+      "date": "29-Nov-2026"
     },
     "INF769K01FH4": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3172,
-      "date": "27-Nov-2026"
+      "price": 1000.6212,
+      "date": "29-Nov-2026"
     },
     "INF769K01FM4": {
       "type": "MUTUAL_FUND",
       "name": "Mirae Asset Overnight Fund",
-      "price": 1000.3186,
-      "date": "27-Nov-2026"
+      "price": 1000.6236,
+      "date": "29-Nov-2026"
     },
     "INF2ZSC01085": {
       "type": "MUTUAL_FUND",
@@ -88199,38 +88199,38 @@
     "INF082J01093": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 90.254,
-      "date": "26-Nov-2026"
+      "price": 89.837,
+      "date": "27-Nov-2026"
     },
     "INF082J01101": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 88.974,
-      "date": "26-Nov-2026"
+      "price": 88.563,
+      "date": "27-Nov-2026"
     },
     "INF082J01119": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 88.974,
-      "date": "26-Nov-2026"
+      "price": 88.563,
+      "date": "27-Nov-2026"
     },
     "INF082J01275": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 88.072,
-      "date": "26-Nov-2026"
+      "price": 87.664,
+      "date": "27-Nov-2026"
     },
     "INF082J01283": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 86.795,
-      "date": "26-Nov-2026"
+      "price": 86.393,
+      "date": "27-Nov-2026"
     },
     "INF082J01291": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Diversified Equity All Cap Active FOF",
-      "price": 86.795,
-      "date": "26-Nov-2026"
+      "price": 86.393,
+      "date": "27-Nov-2026"
     },
     "INF082J01150": {
       "type": "MUTUAL_FUND",
@@ -88247,26 +88247,26 @@
     "INF082J01168": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Multi Asset Active FOF",
-      "price": 37.1484,
-      "date": "26-Nov-2026"
+      "price": 37.1174,
+      "date": "27-Nov-2026"
     },
     "INF082J01341": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Multi Asset Active FOF",
-      "price": 36.1197,
-      "date": "26-Nov-2026"
+      "price": 36.0892,
+      "date": "27-Nov-2026"
     },
     "INF082J01416": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Nifty 50 ETF FOF",
-      "price": 15.4853,
-      "date": "26-Nov-2026"
+      "price": 15.2701,
+      "date": "27-Nov-2026"
     },
     "INF082J01424": {
       "type": "MUTUAL_FUND",
       "name": "Quantum Nifty 50 ETF FOF",
-      "price": 15.4059,
-      "date": "26-Nov-2026"
+      "price": 15.1917,
+      "date": "27-Nov-2026"
     },
     "INF200KB1AA9": {
       "type": "MUTUAL_FUND",
