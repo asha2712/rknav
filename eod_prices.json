@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:01:07.980444+05:30",
+  "updated_at": "2026-12-14T13:18:00.863579+05:30",
   "total_instruments": 27092,
   "data": {
     "IN0020200104": {
@@ -48221,38 +48221,38 @@
     "INF846K01J46": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 40.8,
-      "date": "10-Dec-2026"
+      "price": 41.01,
+      "date": "11-Dec-2026"
     },
     "INF846K01J53": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 27.37,
-      "date": "10-Dec-2026"
+      "price": 27.52,
+      "date": "11-Dec-2026"
     },
     "INF846K01J61": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 27.37,
-      "date": "10-Dec-2026"
+      "price": 27.52,
+      "date": "11-Dec-2026"
     },
     "INF846K01J79": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 36.48,
-      "date": "10-Dec-2026"
+      "price": 36.67,
+      "date": "11-Dec-2026"
     },
     "INF846K01J87": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 21.28,
-      "date": "10-Dec-2026"
+      "price": 21.39,
+      "date": "11-Dec-2026"
     },
     "INF846K01J95": {
       "type": "MUTUAL_FUND",
       "name": "Axis Large & Mid Cap Fund",
-      "price": 21.28,
-      "date": "10-Dec-2026"
+      "price": 21.39,
+      "date": "11-Dec-2026"
     },
     "INF0QA701763": {
       "type": "MUTUAL_FUND",
@@ -53639,38 +53639,38 @@
     "INF846KA1366": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.9346,
-      "date": "10-Dec-2026"
+      "price": 10.9544,
+      "date": "11-Dec-2026"
     },
     "INF846KA1374": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.9346,
-      "date": "10-Dec-2026"
+      "price": 10.9544,
+      "date": "11-Dec-2026"
     },
     "INF846KA1382": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.9346,
-      "date": "10-Dec-2026"
+      "price": 10.9544,
+      "date": "11-Dec-2026"
     },
     "INF846KA1333": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.809,
-      "date": "10-Dec-2026"
+      "price": 10.8283,
+      "date": "11-Dec-2026"
     },
     "INF846KA1341": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.809,
-      "date": "10-Dec-2026"
+      "price": 10.8283,
+      "date": "11-Dec-2026"
     },
     "INF846KA1358": {
       "type": "MUTUAL_FUND",
       "name": "Axis Multi-Asset Omni FoF",
-      "price": 10.809,
-      "date": "10-Dec-2026"
+      "price": 10.8283,
+      "date": "11-Dec-2026"
     },
     "INF846K019J6": {
       "type": "MUTUAL_FUND",
@@ -88949,38 +88949,38 @@
     "INF251K01QT5": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 15.8911,
-      "date": "10-Dec-2026"
+      "price": 15.9671,
+      "date": "11-Dec-2026"
     },
     "INF251K01QU3": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 15.8911,
-      "date": "10-Dec-2026"
+      "price": 15.9671,
+      "date": "11-Dec-2026"
     },
     "INF251K01QV1": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 15.8911,
-      "date": "10-Dec-2026"
+      "price": 15.9671,
+      "date": "11-Dec-2026"
     },
     "INF251K01QR9": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 14.9807,
-      "date": "10-Dec-2026"
+      "price": 15.052,
+      "date": "11-Dec-2026"
     },
     "INF251K01QS7": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 14.9807,
-      "date": "10-Dec-2026"
+      "price": 15.052,
+      "date": "11-Dec-2026"
     },
     "INF251K01QQ1": {
       "type": "MUTUAL_FUND",
       "name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "price": 14.9807,
-      "date": "10-Dec-2026"
+      "price": 15.052,
+      "date": "11-Dec-2026"
     },
     "INF740K01PD3": {
       "type": "MUTUAL_FUND",
@@ -89309,14 +89309,14 @@
     "INF179KC1BO4": {
       "type": "MUTUAL_FUND",
       "name": "HDFC Developed World Overseas Equity Passive FOF",
-      "price": 20.073,
-      "date": "10-Dec-2026"
+      "price": 19.721,
+      "date": "11-Dec-2026"
     },
     "INF179KC1BP1": {
       "type": "MUTUAL_FUND",
       "name": "HDFC Developed World Overseas Equity Passive FOF",
-      "price": 19.602,
-      "date": "10-Dec-2026"
+      "price": 19.258,
+      "date": "11-Dec-2026"
     },
     "INF109KA1CE0": {
       "type": "MUTUAL_FUND",
