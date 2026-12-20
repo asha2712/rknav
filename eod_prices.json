@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:43:04.927219+05:30",
+  "updated_at": "2026-12-21T03:00:39.967349+05:30",
   "total_instruments": 27222,
   "data": {
     "IN0020200104": {
@@ -27839,38 +27839,38 @@
     "INF277KA1EE2": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
-      "price": 1071.371,
-      "date": "19-Dec-2026"
+      "price": 1071.5817,
+      "date": "20-Dec-2026"
     },
     "INF277KA1EF9": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
-      "price": 1066.2511,
-      "date": "19-Dec-2026"
+      "price": 1066.4561,
+      "date": "20-Dec-2026"
     },
     "INF277K01YD8": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
-      "price": 4498.1185,
-      "date": "19-Dec-2026"
+      "price": 4498.9833,
+      "date": "20-Dec-2026"
     },
     "INF277K012D2": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
       "price": 1001.5187,
-      "date": "19-Dec-2026"
+      "date": "20-Dec-2026"
     },
     "INF277K01YE6": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
-      "price": 4560.3412,
-      "date": "19-Dec-2026"
+      "price": 4561.2379,
+      "date": "20-Dec-2026"
     },
     "INF277K011D4": {
       "type": "MUTUAL_FUND",
       "name": "Tata Liquid Fund",
       "price": 1001.5157,
-      "date": "19-Dec-2026"
+      "date": "20-Dec-2026"
     },
     "INF044D01542": {
       "type": "MUTUAL_FUND",
@@ -31392,25 +31392,25 @@
       "type": "MUTUAL_FUND",
       "name": "Tata Overnight Fund",
       "price": 1000.0006,
-      "date": "19-Dec-2026"
+      "date": "20-Dec-2026"
     },
     "INF277K017T7": {
       "type": "MUTUAL_FUND",
       "name": "Tata Overnight Fund",
       "price": 1000.0006,
-      "date": "19-Dec-2026"
+      "date": "20-Dec-2026"
     },
     "INF277K018T5": {
       "type": "MUTUAL_FUND",
       "name": "Tata Overnight Fund",
-      "price": 1476.6057,
-      "date": "19-Dec-2026"
+      "price": 1476.849,
+      "date": "20-Dec-2026"
     },
     "INF277K016T9": {
       "type": "MUTUAL_FUND",
       "name": "Tata Overnight Fund",
-      "price": 1463.5891,
-      "date": "19-Dec-2026"
+      "price": 1463.825,
+      "date": "20-Dec-2026"
     },
     "INF0GCD01461": {
       "type": "MUTUAL_FUND",
