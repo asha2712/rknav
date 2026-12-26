@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:18:50.166732+05:30",
+  "updated_at": "2026-12-27T03:14:16.645264+05:30",
   "total_instruments": 27311,
   "data": {
     "IN0020200104": {
@@ -25703,44 +25703,44 @@
     "INF209K01RU9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 460.784,
-      "date": "24-Dec-2026"
+      "price": 461.0655,
+      "date": "27-Dec-2026"
     },
     "INF209K01VA3": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 467.2835,
-      "date": "24-Dec-2026"
+      "price": 467.5743,
+      "date": "27-Dec-2026"
     },
     "INF209K01KQ2": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF209K01SQ5": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF209K01UZ2": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
       "price": 100.195,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF209K01VD7": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 140.5327,
-      "date": "24-Dec-2026"
+      "price": 140.6201,
+      "date": "27-Dec-2026"
     },
     "INF209K01VC9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.3161,
-      "date": "24-Dec-2026"
+      "price": 100.3785,
+      "date": "27-Dec-2026"
     },
     "INF209K01KN9": {
       "type": "MUTUAL_FUND",
@@ -25763,8 +25763,8 @@
     "INF209KA1LI1": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 106.8251,
-      "date": "24-Dec-2026"
+      "price": 106.8903,
+      "date": "27-Dec-2026"
     },
     "INF209K01KP4": {
       "type": "MUTUAL_FUND",
@@ -25775,14 +25775,14 @@
     "INF209K01KU4": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.3138,
-      "date": "24-Dec-2026"
+      "price": 100.3751,
+      "date": "27-Dec-2026"
     },
     "INF209KA1LJ9": {
       "type": "MUTUAL_FUND",
       "name": "Aditya Birla Sun Life Liquid Fund",
-      "price": 100.3138,
-      "date": "24-Dec-2026"
+      "price": 100.3751,
+      "date": "27-Dec-2026"
     },
     "INF0QA701029": {
       "type": "MUTUAL_FUND",
@@ -26346,97 +26346,97 @@
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
       "price": 1508.8499,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01BB1": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 6419.0908,
-      "date": "25-Dec-2026"
+      "price": 6421.4258,
+      "date": "27-Dec-2026"
     },
     "INF090I01BL0": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1244.8634,
-      "date": "24-Dec-2026"
+      "price": 1244.2967,
+      "date": "27-Dec-2026"
     },
     "INF090I01BI6": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1244.8634,
-      "date": "24-Dec-2026"
+      "price": 1244.2967,
+      "date": "27-Dec-2026"
     },
     "INF090I01JV2": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 4349.7874,
-      "date": "25-Dec-2026"
+      "price": 4351.5422,
+      "date": "27-Dec-2026"
     },
     "INF090I01BF2": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
       "price": 1000.0,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01JW0": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
       "price": 1002.7792,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01JX8": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1022.5161,
-      "date": "24-Dec-2026"
+      "price": 1021.9698,
+      "date": "27-Dec-2026"
     },
     "INF090I01JY6": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1022.5161,
-      "date": "24-Dec-2026"
+      "price": 1021.9698,
+      "date": "27-Dec-2026"
     },
     "INF090I01BG0": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 4310.1558,
-      "date": "25-Dec-2026"
+      "price": 4311.881,
+      "date": "27-Dec-2026"
     },
     "INF090I01BM8": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1039.9251,
-      "date": "24-Dec-2026"
+      "price": 1039.376,
+      "date": "27-Dec-2026"
     },
     "INF090I01BH8": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 1039.9251,
-      "date": "24-Dec-2026"
+      "price": 1039.376,
+      "date": "27-Dec-2026"
     },
     "INF090I01LR6": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
       "price": 10.0,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01LP0": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 18.3513,
-      "date": "24-Dec-2026"
+      "price": 18.3624,
+      "date": "27-Dec-2026"
     },
     "INF090I01LQ8": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
       "price": 10.0,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01LO3": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund",
-      "price": 18.3513,
-      "date": "24-Dec-2026"
+      "price": 18.3624,
+      "date": "27-Dec-2026"
     },
     "INF090I01BD7": {
       "type": "MUTUAL_FUND",
@@ -26448,19 +26448,19 @@
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund- Institution",
       "price": 1000.0,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01BJ4": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund- Institution",
-      "price": 1055.2302,
-      "date": "24-Dec-2026"
+      "price": 1054.7184,
+      "date": "27-Dec-2026"
     },
     "INF090I01BE5": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Liquid Fund- Institution",
-      "price": 1055.2302,
-      "date": "24-Dec-2026"
+      "price": 1054.7184,
+      "date": "27-Dec-2026"
     },
     "INF179KB1HP9": {
       "type": "MUTUAL_FUND",
@@ -27396,61 +27396,61 @@
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
       "price": 100.304,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF223J01NR7": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 134.5005,
-      "date": "24-Dec-2026"
+      "price": 134.5834,
+      "date": "27-Dec-2026"
     },
     "INF223J01NS5": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 377.4011,
-      "date": "24-Dec-2026"
+      "price": 377.6335,
+      "date": "27-Dec-2026"
     },
     "INF223J01NT3": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 115.6157,
-      "date": "24-Dec-2026"
+      "price": 114.7665,
+      "date": "27-Dec-2026"
     },
     "INF223J01NU1": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 115.6157,
-      "date": "24-Dec-2026"
+      "price": 114.7665,
+      "date": "27-Dec-2026"
     },
     "INF223J01NV9": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 100.607,
-      "date": "24-Dec-2026"
+      "price": 100.5663,
+      "date": "27-Dec-2026"
     },
     "INF223J01NW7": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 100.607,
-      "date": "24-Dec-2026"
+      "price": 100.5663,
+      "date": "27-Dec-2026"
     },
     "INF223J01BP6": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 372.3506,
-      "date": "24-Dec-2026"
+      "price": 372.5767,
+      "date": "27-Dec-2026"
     },
     "INF223J01BL5": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 115.9876,
-      "date": "24-Dec-2026"
+      "price": 115.1276,
+      "date": "27-Dec-2026"
     },
     "INF223J01BU6": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Liquid Fund",
-      "price": 100.605,
-      "date": "24-Dec-2026"
+      "price": 100.5653,
+      "date": "27-Dec-2026"
     },
     "INF223J01BI1": {
       "type": "MUTUAL_FUND",
@@ -27659,86 +27659,86 @@
     "INF200K01UR8": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1475.918,
-      "date": "25-Dec-2026"
+      "price": 1476.5131,
+      "date": "27-Dec-2026"
     },
     "INF200K01US6": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1475.918,
-      "date": "25-Dec-2026"
+      "price": 1476.5131,
+      "date": "27-Dec-2026"
     },
     "INF200K01UQ0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1144.2781,
-      "date": "25-Dec-2026"
+      "price": 1144.0484,
+      "date": "27-Dec-2026"
     },
     "INF200K01UU2": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1385.7765,
-      "date": "25-Dec-2026"
+      "price": 1386.3352,
+      "date": "27-Dec-2026"
     },
     "INF200K01UV0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1385.7765,
-      "date": "25-Dec-2026"
+      "price": 1386.3352,
+      "date": "27-Dec-2026"
     },
     "INF200K01UT4": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4519.7258,
-      "date": "25-Dec-2026"
+      "price": 4521.5483,
+      "date": "27-Dec-2026"
     },
     "INF200K01LU1": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4509.4578,
-      "date": "25-Dec-2026"
+      "price": 4511.2525,
+      "date": "27-Dec-2026"
     },
     "INF200K01LR7": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1448.7282,
-      "date": "25-Dec-2026"
+      "price": 1449.3049,
+      "date": "27-Dec-2026"
     },
     "INF200K01LX5": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1140.9622,
-      "date": "25-Dec-2026"
+      "price": 1140.7391,
+      "date": "27-Dec-2026"
     },
     "INF200K01LY3": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1466.0576,
-      "date": "25-Dec-2026"
+      "price": 1466.6411,
+      "date": "27-Dec-2026"
     },
     "INF200K01LZ0": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1466.0576,
-      "date": "25-Dec-2026"
+      "price": 1466.6411,
+      "date": "27-Dec-2026"
     },
     "INF200K01MB9": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1378.8802,
-      "date": "25-Dec-2026"
+      "price": 1379.4291,
+      "date": "27-Dec-2026"
     },
     "INF200K01MC7": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 1378.8802,
-      "date": "25-Dec-2026"
+      "price": 1379.4291,
+      "date": "27-Dec-2026"
     },
     "INF200K01MA1": {
       "type": "MUTUAL_FUND",
       "name": "SBI LIQUID FUND",
-      "price": 4467.2175,
-      "date": "25-Dec-2026"
+      "price": 4468.9956,
+      "date": "27-Dec-2026"
     },
     "INF903JA1JK3": {
       "type": "MUTUAL_FUND",
@@ -30095,50 +30095,50 @@
     "INF209KB1ZL4": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1004.3336,
-      "date": "24-Dec-2026"
+      "price": 1004.8485,
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZJ8": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.9938,
-      "date": "24-Dec-2026"
+      "price": 1001.5071,
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZE9": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1000.9585,
-      "date": "24-Dec-2026"
+      "price": 1001.46,
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZI0": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
       "price": 1000.02,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZD1": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
       "price": 1000.02,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZG4": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1004.2273,
-      "date": "24-Dec-2026"
+      "price": 1004.7304,
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZH2": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1513.7013,
-      "date": "24-Dec-2026"
+      "price": 1514.4774,
+      "date": "27-Dec-2026"
     },
     "INF209KB1ZC3": {
       "type": "MUTUAL_FUND",
       "name": "ADITYA BIRLA SUN LIFE OVERNIGHT FUND",
-      "price": 1499.6047,
-      "date": "24-Dec-2026"
+      "price": 1500.356,
+      "date": "27-Dec-2026"
     },
     "INF0QA701AE3": {
       "type": "MUTUAL_FUND",
@@ -30612,49 +30612,49 @@
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
       "price": 1000.0001,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01ST7": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
       "price": 1000.0007,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF090I01SR1": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1000.6559,
-      "date": "24-Dec-2026"
+      "price": 1000.0026,
+      "date": "27-Dec-2026"
     },
     "INF090I01SQ3": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1000.6559,
-      "date": "24-Dec-2026"
+      "price": 1000.0026,
+      "date": "27-Dec-2026"
     },
     "INF090I01SN0": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1000.6536,
-      "date": "24-Dec-2026"
+      "price": 1000.0066,
+      "date": "27-Dec-2026"
     },
     "INF090I01SP5": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1000.6536,
-      "date": "24-Dec-2026"
+      "price": 1000.0066,
+      "date": "27-Dec-2026"
     },
     "INF090I01SO8": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1455.2448,
-      "date": "25-Dec-2026"
+      "price": 1455.7152,
+      "date": "27-Dec-2026"
     },
     "INF090I01SS9": {
       "type": "MUTUAL_FUND",
       "name": "Franklin India Overnight Fund",
-      "price": 1460.6251,
-      "date": "25-Dec-2026"
+      "price": 1461.1008,
+      "date": "27-Dec-2026"
     },
     "INF179KB1HY1": {
       "type": "MUTUAL_FUND",
@@ -31175,50 +31175,50 @@
     "INF663L01T35": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1000.0088,
-      "date": "24-Dec-2026"
+      "price": 1000.0089,
+      "date": "27-Dec-2026"
     },
     "INF663L01T01": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1441.7572,
-      "date": "24-Dec-2026"
+      "price": 1442.4567,
+      "date": "27-Dec-2026"
     },
     "INF663L01T19": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1001.0291,
-      "date": "24-Dec-2026"
+      "price": 1000.534,
+      "date": "27-Dec-2026"
     },
     "INF663L01T27": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1001.0291,
-      "date": "24-Dec-2026"
+      "price": 1000.534,
+      "date": "27-Dec-2026"
     },
     "INF663L01T76": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
       "price": 1000.0,
-      "date": "24-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF663L01T50": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1007.6812,
-      "date": "24-Dec-2026"
+      "price": 1007.1814,
+      "date": "27-Dec-2026"
     },
     "INF663L01T68": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1007.6812,
-      "date": "24-Dec-2026"
+      "price": 1007.1814,
+      "date": "27-Dec-2026"
     },
     "INF663L01T43": {
       "type": "MUTUAL_FUND",
       "name": "PGIM India Overnight Fund",
-      "price": 1435.1341,
-      "date": "24-Dec-2026"
+      "price": 1435.8276,
+      "date": "27-Dec-2026"
     },
     "INF966L01AZ7": {
       "type": "MUTUAL_FUND",
@@ -31271,50 +31271,50 @@
     "INF200K01TJ7": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1412.6022,
-      "date": "25-Dec-2026"
+      "price": 1413.0677,
+      "date": "27-Dec-2026"
     },
     "INF200K01TK5": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 4551.0912,
-      "date": "25-Dec-2026"
+      "price": 4552.591,
+      "date": "27-Dec-2026"
     },
     "INF200K01TL3": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1442.4695,
-      "date": "25-Dec-2026"
+      "price": 1442.9449,
+      "date": "27-Dec-2026"
     },
     "INF200K01TM1": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1442.4695,
-      "date": "25-Dec-2026"
+      "price": 1442.9449,
+      "date": "27-Dec-2026"
     },
     "INF200K01LN6": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1405.7816,
-      "date": "25-Dec-2026"
+      "price": 1406.2412,
+      "date": "27-Dec-2026"
     },
     "INF200K01LQ9": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 4488.4748,
-      "date": "25-Dec-2026"
+      "price": 4489.9424,
+      "date": "27-Dec-2026"
     },
     "INF200K01LO4": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1435.3986,
-      "date": "25-Dec-2026"
+      "price": 1435.8679,
+      "date": "27-Dec-2026"
     },
     "INF200K01LP1": {
       "type": "MUTUAL_FUND",
       "name": "SBI OVERNIGHT FUND",
-      "price": 1435.3986,
-      "date": "25-Dec-2026"
+      "price": 1435.8679,
+      "date": "27-Dec-2026"
     },
     "INF903JA1HJ9": {
       "type": "MUTUAL_FUND",
@@ -72804,85 +72804,85 @@
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
       "price": 1002.7594,
-      "date": "25-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF205K01MF9": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 3968.8317,
-      "date": "25-Dec-2026"
+      "price": 3970.4674,
+      "date": "27-Dec-2026"
     },
     "INF205K01MG7": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1087.7384,
-      "date": "25-Dec-2026"
+      "price": 1088.1867,
+      "date": "27-Dec-2026"
     },
     "INF205K01MH5": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1087.7384,
-      "date": "25-Dec-2026"
+      "price": 1088.1867,
+      "date": "27-Dec-2026"
     },
     "INF205KA1BE5": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1072.8635,
-      "date": "25-Dec-2026"
+      "price": 1073.3057,
+      "date": "27-Dec-2026"
     },
     "INF205K01MI3": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1072.8635,
-      "date": "25-Dec-2026"
+      "price": 1073.3057,
+      "date": "27-Dec-2026"
     },
     "INF205K01ME2": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
       "price": 1005.8604,
-      "date": "25-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF205K01HM5": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 3931.4841,
-      "date": "25-Dec-2026"
+      "price": 3933.0892,
+      "date": "27-Dec-2026"
     },
     "INF205K01HQ6": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1008.301,
-      "date": "25-Dec-2026"
+      "price": 1008.7127,
+      "date": "27-Dec-2026"
     },
     "INF205K01HP8": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1008.301,
-      "date": "25-Dec-2026"
+      "price": 1008.7127,
+      "date": "27-Dec-2026"
     },
     "INF205K01HG7": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 3456.1379,
-      "date": "25-Dec-2026"
+      "price": 3457.4637,
+      "date": "27-Dec-2026"
     },
     "INF205K01HH5": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1004.4916,
-      "date": "25-Dec-2026"
+      "price": 1004.8769,
+      "date": "27-Dec-2026"
     },
     "INF205KA1BD7": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1019.0378,
-      "date": "25-Dec-2026"
+      "price": 1019.4538,
+      "date": "27-Dec-2026"
     },
     "INF205K01HO1": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Liquid Fund",
-      "price": 1019.0378,
-      "date": "25-Dec-2026"
+      "price": 1019.4538,
+      "date": "27-Dec-2026"
     },
     "INF22M001010": {
       "type": "MUTUAL_FUND",
@@ -77322,25 +77322,25 @@
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
       "price": 1000.5303,
-      "date": "25-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF205KA1163": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1414.5868,
-      "date": "25-Dec-2026"
+      "price": 1415.068,
+      "date": "27-Dec-2026"
     },
     "INF205KA1155": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1004.6019,
-      "date": "25-Dec-2026"
+      "price": 1004.9438,
+      "date": "27-Dec-2026"
     },
     "INF205KA1148": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1004.6019,
-      "date": "25-Dec-2026"
+      "price": 1004.9438,
+      "date": "27-Dec-2026"
     },
     "INF205KA1130": {
       "type": "MUTUAL_FUND",
@@ -77352,31 +77352,31 @@
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
       "price": 1000.1395,
-      "date": "25-Dec-2026"
+      "date": "27-Dec-2026"
     },
     "INF205KA1114": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1409.0528,
-      "date": "25-Dec-2026"
+      "price": 1409.5276,
+      "date": "27-Dec-2026"
     },
     "INF205KA1106": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1005.3707,
-      "date": "25-Dec-2026"
+      "price": 1005.7092,
+      "date": "27-Dec-2026"
     },
     "INF205KA1098": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1005.3707,
-      "date": "25-Dec-2026"
+      "price": 1005.7092,
+      "date": "27-Dec-2026"
     },
     "INF205KA1080": {
       "type": "MUTUAL_FUND",
       "name": "Invesco India Overnight Fund",
-      "price": 1000.9511,
-      "date": "25-Dec-2026"
+      "price": 1001.2887,
+      "date": "27-Dec-2026"
     },
     "INF22M001036": {
       "type": "MUTUAL_FUND",
